@@ -1,8 +1,6 @@
 module github.com/wangtengda0310/gobee/lvan
 
-go 1.24.0
-
-toolchain go1.24.5
+go 1.25.0
 
 require (
 	github.com/gofrs/flock v0.12.1
@@ -10,8 +8,8 @@ require (
 	github.com/robfig/cron v1.2.0
 	github.com/vmihailenco/msgpack/v5 v5.4.1
 	github.com/wangtengda0310/gobee/agent v0.0.0+incompatible
-	golang.org/x/mod v0.29.0
-	golang.org/x/text v0.31.0
+	golang.org/x/mod v0.37.0
+	golang.org/x/text v0.39.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
